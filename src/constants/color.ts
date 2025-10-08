@@ -1,0 +1,2 @@
+export const DEFAULT_SATURATION_VALUE = 100;
+export const DEFAULT_LIGHTNESS_VALUE = 50;

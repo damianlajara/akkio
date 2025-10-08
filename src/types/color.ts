@@ -3,6 +3,7 @@ export interface Color {
   hue: number;
   rgb: string;
   hex: string;
+  hsl: string;
   distance?: number;
   exactMatch?: boolean;
 }
@@ -30,4 +31,17 @@ export interface ColorApiResponse {
     exact_match_name: boolean;
     distance: number;
   };
+}
+
+export interface ColorGap {
+  startHue: number;
+  endHue: number;
+  startName: string;
+  endName: string;
+}
+
+export interface CoarseSample {
+  h: number;
+  name: string;
+  data: Color;
 }

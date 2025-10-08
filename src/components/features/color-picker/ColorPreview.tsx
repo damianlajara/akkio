@@ -1,9 +1,9 @@
 import type { Color } from '@/types/color';
 
-type ColorPreviewProps = {
+interface ColorPreviewProps {
   color: Color;
-};
+}
 
 export default function ColorPreview({ color }: ColorPreviewProps) {
-  return <div>{color.hex}</div>;
+  return <div className="h-24 w-full" style={{ backgroundColor: color.hex }} />;
 }
